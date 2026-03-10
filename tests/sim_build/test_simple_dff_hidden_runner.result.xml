@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1773153352" />
+    <testcase name="dff_simple_test" classname="test_simple_dff_hidden" file="C:\Users\ASUS\simple_dff\tests\test_simple_dff_hidden.py" lineno="16" time="0.0" sim_time_ns="115000" ratio_time="inf" />
+  </testsuite>
+</testsuites>
